@@ -1,0 +1,5 @@
+Insights
+
+1) The total sales increase per year.
+2) Technology category has the highest sales.
+3) Top 10 sales drive a huge portion of sales.
